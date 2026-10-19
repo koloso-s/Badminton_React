@@ -9,6 +9,7 @@ import MatchBox from "./components/MatchBox";
 import "./App.css";
 import Results from "./components/Results";
 import ChangeGroup from "./components/ChangeGroup";
+import Download_data from "./components/DownloadData";
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
           <Route path="/tournament/show" element={<Tournament show={true} />} />
           <Route path="/showresults" element={<Results />} />
           <Route path="/changegroup" element={<ChangeGroup />} />
+          <Route path="/download_data" element={<Download_data />} />
           <Route
             path="/matchbox"
             element={

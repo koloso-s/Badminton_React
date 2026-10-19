@@ -55,6 +55,7 @@ const HomePage = () => {
         >Przejdź do Turnieju</Link>
 
         <Link to="/changegroup">Zmień Grupę</Link>
+        <Link to="/download_data">Pobierz dane</Link>
       </div>
     </div>
   );
