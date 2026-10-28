@@ -92,9 +92,9 @@ app.put("/api/players/:id/change-group", async (req, res) => {
 
     await db.query(
       `UPDATE zawodnik
-       SET grupa = ?, group_change_date = CURDATE()
-       WHERE id = ?`,
-      [newGroup, id],
+      SET grupa = ?, group_change_date = CURDATE(), previous_grupa = ?
+      WHERE id = ?`,
+      [newGroup, oldGroup, id],
     );
 
     return res.json({

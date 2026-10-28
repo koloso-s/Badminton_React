@@ -68,8 +68,10 @@ const Tournament = ({ show }) => {
               });
               setGroup((prevGroup) =>
                 prevGroup === "podstawowa"
-                  ? "zaawansowana"
-                  : "podstawowa"
+                  ? "średniozaawansowana"
+                  : prevGroup === "średniozaawansowana"
+                    ? "zaawansowana"
+                    : "podstawowa"
               );
               timeout = setTimeout(() => {
                 startScrolling();

@@ -10,7 +10,7 @@ const Results = () => {
   const [playersPodstawowa, setPlayersPodstawowa] = useState([]);
   const [playersSredniozaawansowana, setPlayersSredniozaawansowana] = useState([]);
   const [playersZaawansowana, setPlayersZaawansowana] = useState([]);
-  const MIGRATION_DATE = "2026-10-04";
+  const MIGRATION_DATE = "2026-10-11";
   const punkty = {
     1: 100,
     2: 94,
@@ -231,37 +231,38 @@ const Results = () => {
     }
     return null;
   };
+
   const getPlayerTransitions = (player) => {
     const transitions = [];
-    const currentGroup =
-      normalizeGroup(player.grupa);
-    const migrationPreviousGroup =
-      normalizeGroup(
-        player.zmiana_2_turniej
-      );
-    const normalChangeDate =
-      getDateOnly(
-        player.group_change_date
-      );
-    const normalChangeFrom =
-      normalizeGroup(
-        player.group_change_from
-      );
+
+    const currentGroup = normalizeGroup(player.grupa);
+
+    const migrationPreviousGroup = normalizeGroup(
+      player.zmiana_2_turniej
+    );
+
+    const normalChangeDate = getDateOnly(
+      player.group_change_date
+    );
+
+    const normalChangeFrom = normalizeGroup(
+      player.previous_grupa
+    );
+
     if (migrationPreviousGroup) {
-      let migrationTarget =
-        currentGroup;
+      let migrationTarget = currentGroup;
+
       if (
         normalChangeDate &&
         normalChangeDate > MIGRATION_DATE &&
         normalChangeFrom
       ) {
-        migrationTarget =
-          normalChangeFrom;
+        migrationTarget = normalChangeFrom;
       }
+
       if (
         migrationTarget &&
-        migrationPreviousGroup !==
-        migrationTarget
+        migrationPreviousGroup !== migrationTarget
       ) {
         transitions.push({
           date: MIGRATION_DATE,
@@ -270,41 +271,34 @@ const Results = () => {
         });
       }
     }
-    if (normalChangeDate) {
-      let afterGroup =
-        currentGroup;
+
+    if (normalChangeDate && normalChangeFrom) {
+      let afterGroup = currentGroup;
+
       if (
         migrationPreviousGroup &&
         normalChangeDate < MIGRATION_DATE
       ) {
-        afterGroup =
-          migrationPreviousGroup;
+        afterGroup = migrationPreviousGroup;
       }
-      let beforeGroup =
-        normalChangeFrom;
-      if (!beforeGroup) {
-        beforeGroup =
-          getLegacyPreviousGroup(
-            afterGroup
-          );
-      }
+
       if (
-        beforeGroup &&
         afterGroup &&
-        beforeGroup !== afterGroup
+        normalChangeFrom !== afterGroup
       ) {
         transitions.push({
           date: normalChangeDate,
-          from: beforeGroup,
+          from: normalChangeFrom,
           to: afterGroup,
         });
       }
     }
-    return transitions.sort(
-      (a, b) =>
-        a.date.localeCompare(b.date)
+
+    return transitions.sort((a, b) =>
+      a.date.localeCompare(b.date)
     );
   };
+
   const hasChangedGroup = (player) => {
     return Boolean(
       player.group_change_date
@@ -370,32 +364,37 @@ const Results = () => {
     }
     return 1;
   };
-  const getPointsMultiplier = (
-    player,
-    date
-  ) => {
-    const tournamentDate =
-      getDateOnly(date);
+  const getPointsMultiplier = (player, date) => {
+    const tournamentDate = getDateOnly(date);
+
     if (!tournamentDate) {
       return 1;
     }
-    const transitions =
-      getPlayerTransitions(player);
-    let multiplier = 1;
-    transitions.forEach(
-      (transition) => {
-        if (
-          tournamentDate <
-          transition.date
-        ) {
-          multiplier *=
-            getTransitionMultiplier(
-              transition.from,
-              transition.to
-            );
-        }
-      }
+
+    const migrationPreviousGroup = normalizeGroup(
+      player.zmiana_2_turniej
     );
+
+    const transitions = getPlayerTransitions(player);
+
+    const transitionsToApply = migrationPreviousGroup
+      ? transitions.filter(
+        (transition) =>
+          transition.date === MIGRATION_DATE
+      )
+      : transitions;
+
+    let multiplier = 1;
+
+    transitionsToApply.forEach((transition) => {
+      if (tournamentDate < transition.date) {
+        multiplier *= getTransitionMultiplier(
+          transition.from,
+          transition.to
+        );
+      }
+    });
+
     return multiplier;
   };
   const getResultsByGroup = (

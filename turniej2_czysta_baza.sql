@@ -1010,7 +1010,7 @@ CREATE TABLE `wyniki` (
   `player1_points` int(11) DEFAULT 0,
   `player2_points` int(11) DEFAULT 0,
   `status` enum('','trwajacy','zakonczony') NOT NULL DEFAULT '',
-  `grupa` enum('podstawowa','zaawansowana') NOT NULL,
+  `grupa` enum('podstawowa','zaawansowana','średniozaawansowana') NOT NULL,
   `boisko` int(11) DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
@@ -1024,10 +1024,11 @@ CREATE TABLE `zawodnik` (
   `id` int(11) NOT NULL,
   `fname` varchar(50) NOT NULL,
   `lname` varchar(50) NOT NULL,
-  `grupa` varchar(20) NOT NULL,
-  `group_change_date` date DEFAULT NULL
+  `grupa` enum('podstawowa','średniozaawansowana','zaawansowana','') NOT NULL,
+  `previous_grupa` enum('podstawowa','średniozaawansowana','zaawansowana') DEFAULT NULL,
+  `group_change_date` date DEFAULT NULL,
+  `zmiana_2_turniej` enum('podstawowa','średniozaawansowana','zaawansowana') DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
 --
 -- Indeksy dla zrzutów tabel
 --

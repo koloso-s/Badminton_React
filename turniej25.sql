@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Wrz 27, 2026 at 05:57 PM
+-- Generation Time: Paź 28, 2026 at 05:46 PM
 -- Wersja serwera: 10.4.32-MariaDB
 -- Wersja PHP: 8.0.30
 
@@ -72,6 +72,15 @@ CREATE TABLE `tabela_8x` (
   `1_2_1` int(11) DEFAULT NULL,
   `1_2_2` int(11) DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `tabela_8x`
+--
+
+INSERT INTO `tabela_8x` (`id`, `data`, `grupa`, `main1`, `main2`, `main3`, `main4`, `main5`, `main6`, `main7`, `main8`, `p1_4_1`, `p1_4_2`, `p1_4_3`, `p1_4_4`, `p1_2_1`, `p1_2_2`, `l_1_4_1`, `l_1_4_2`, `l_1_4_3`, `l_1_4_4`, `l_1_4_c1`, `l_1_4_c2`, `l_1_4_c3`, `l_1_4_c4`, `l_1_2_1`, `l_1_2_2`, `l_1_2_c1`, `l_1_2_c2`, `7_8_1`, `7_8_2`, `5_6_1`, `5_6_2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `1_2_1`, `1_2_2`) VALUES
+(2, '2026-10-11', 'podstawowa', 5, 46, 48, 29, 22, 24, 57, NULL, 5, 29, 48, 46, 29, 48, NULL, 22, 24, 57, 22, 46, 57, 5, 22, 5, 22, 29, NULL, 24, 46, 57, 22, 48, 29, 5, 46, 57, 24, NULL, 48, 22),
+(3, '2026-10-25', 'podstawowa', 57, 22, 58, 29, 48, 14, 46, NULL, 57, 29, 58, 22, 29, 22, NULL, 48, 14, 46, 48, 58, 14, 57, 58, 14, 58, 29, NULL, 46, 48, 57, 58, 22, 29, 14, 48, 57, 46, NULL, 22, 58),
+(4, '2026-10-25', 'zaawansowana', 35, 38, 42, 37, 43, 1, 55, 44, 44, 43, 1, 38, 43, 38, 35, 37, 42, 55, 37, 1, 42, 44, 1, 44, 44, 38, 35, 55, 37, 42, 43, 38, 44, 1, 42, 37, 55, 35, 43, 38);
 
 -- --------------------------------------------------------
 
@@ -186,7 +195,8 @@ CREATE TABLE `tabela_16x` (
 --
 
 INSERT INTO `tabela_16x` (`id`, `data`, `grupa`, `main1`, `main2`, `main3`, `main4`, `main5`, `main6`, `main7`, `main8`, `main9`, `main10`, `main11`, `main12`, `main13`, `main14`, `main15`, `main16`, `p1_8_1`, `p1_8_2`, `p1_8_3`, `p1_8_4`, `p1_8_5`, `p1_8_6`, `p1_8_7`, `p1_8_8`, `p1_4_1`, `p1_4_2`, `p1_4_3`, `p1_4_4`, `p1_2_1`, `p1_2_2`, `l1_8_1`, `l1_8_2`, `l1_8_3`, `l1_8_4`, `l1_8_5`, `l1_8_6`, `l1_8_7`, `l1_8_8`, `l1_8_c1`, `l1_8_c2`, `l1_8_c3`, `l1_8_c4`, `l1_8_c5`, `l1_8_c6`, `l1_8_c7`, `l1_8_c8`, `l_1_4_1`, `l_1_4_2`, `l_1_4_3`, `l_1_4_4`, `l_1_4_c1`, `l_1_4_c2`, `l_1_4_c3`, `l_1_4_c4`, `l_1_2_1`, `l_1_2_2`, `l_1_2_c1`, `l_1_2_c2`, `7_8_1`, `7_8_2`, `5_6_1`, `5_6_2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `13`, `14`, `15`, `16`, `1_2_1`, `1_2_2`, `9_12_1`, `9_12_2`, `9_12_3`, `9_12_4`, `13_16_1`, `13_16_2`, `13_16_3`, `13_16_4`, `13_14_1`, `13_14_2`, `15_16_1`, `15_16_2`, `9_10_1`, `9_10_2`, `11_12_1`, `11_12_2`) VALUES
-(3, '2026-09-27', 'zaawansowana', 1, 31, 32, 33, 34, 35, 36, 37, 38, 40, 41, 42, 43, 44, NULL, NULL, 1, 38, 42, 43, 44, 41, 40, 31, 38, 43, 44, 31, 43, 44, NULL, 37, 34, 33, 32, 35, 36, NULL, 37, 40, 33, 41, 35, 42, 36, 1, 40, 33, 42, 1, 33, 38, 42, 31, 33, 42, 33, 44, 40, 1, 38, 31, 43, 44, 33, 42, 38, 31, 40, 1, 37, 36, 35, 41, 32, 34, NULL, NULL, 43, 44, 37, 41, 35, 36, NULL, 34, 32, NULL, 34, 32, NULL, NULL, 37, 36, 41, 35);
+(3, '2026-09-27', 'zaawansowana', 1, 31, 32, 33, 34, 35, 36, 37, 38, 40, 41, 42, 43, 44, NULL, NULL, 1, 38, 42, 43, 44, 41, 40, 31, 38, 43, 44, 31, 43, 44, NULL, 37, 34, 33, 32, 35, 36, NULL, 37, 40, 33, 41, 35, 42, 36, 1, 40, 33, 42, 1, 33, 38, 42, 31, 33, 42, 33, 44, 40, 1, 38, 31, 43, 44, 33, 42, 38, 31, 40, 1, 37, 36, 35, 41, 32, 34, NULL, NULL, 43, 44, 37, 41, 35, 36, NULL, 34, 32, NULL, 34, 32, NULL, NULL, 37, 36, 41, 35),
+(5, '2026-10-11', 'zaawansowana', 47, 43, 38, 39, 42, 44, 53, 37, 1, 54, 55, NULL, NULL, NULL, NULL, NULL, 47, 1, 42, 39, 38, 44, 53, 43, 1, 42, 38, 43, 1, 43, NULL, 37, NULL, NULL, NULL, 55, 54, NULL, 37, 53, NULL, 44, 55, 39, 54, 47, 53, 44, 55, 47, 44, 42, 47, 38, 44, 47, 44, 1, 53, 55, 42, 38, 43, 44, 1, 47, 42, 38, 53, 55, 39, 37, 54, NULL, NULL, NULL, NULL, NULL, 43, 44, 37, NULL, 39, 54, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 37, 39, NULL, 54);
 
 -- --------------------------------------------------------
 
@@ -359,6 +369,14 @@ CREATE TABLE `tabela_24x` (
   `23_24_1` int(11) DEFAULT NULL,
   `23_24_2` int(11) DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `tabela_24x`
+--
+
+INSERT INTO `tabela_24x` (`id`, `data`, `grupa`, `main1`, `main2`, `main3`, `main4`, `main5`, `main6`, `main7`, `main8`, `main9`, `main10`, `main11`, `main12`, `main13`, `main14`, `main15`, `main16`, `main17`, `main18`, `main19`, `main20`, `main21`, `main22`, `main23`, `main24`, `p1_8_1`, `p1_8_2`, `p1_8_3`, `p1_8_4`, `p1_8_5`, `p1_8_6`, `p1_8_7`, `p1_8_8`, `p1_4_1`, `p1_4_2`, `p1_4_3`, `p1_4_4`, `p1_2_1`, `p1_2_2`, `l1_8_1`, `l1_8_2`, `l1_8_3`, `l1_8_4`, `l1_8_5`, `l1_8_6`, `l1_8_7`, `l1_8_8`, `l1_8_c1`, `l1_8_c2`, `l1_8_c3`, `l1_8_c4`, `l1_8_c5`, `l1_8_c6`, `l1_8_c7`, `l1_8_c8`, `l_1_4_1`, `l_1_4_2`, `l_1_4_3`, `l_1_4_4`, `l_1_4_c1`, `l_1_4_c2`, `l_1_4_c3`, `l_1_4_c4`, `l_1_2_1`, `l_1_2_2`, `l_1_2_c1`, `l_1_2_c2`, `7_8_1`, `7_8_2`, `5_6_1`, `5_6_2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `13`, `14`, `15`, `16`, `1_2_1`, `1_2_2`, `9_12_1`, `9_12_2`, `9_12_3`, `9_12_4`, `13_16_1`, `13_16_2`, `13_16_3`, `13_16_4`, `13_14_1`, `13_14_2`, `15_16_1`, `15_16_2`, `9_10_1`, `9_10_2`, `11_12_1`, `11_12_2`, `Pmain_1`, `Pmain_2`, `Pmain_3`, `Pmain_4`, `Pmain_5`, `Pmain_6`, `Pmain_7`, `Pmain_8`, `Lmain_1`, `Lmain_2`, `Lmain_3`, `Lmain_4`, `Lmain_5`, `Lmain_6`, `Lmain_7`, `Lmain_8`, `Lmain_9`, `Lmain_10`, `Lmain_11`, `Lmain_12`, `Lmain_13`, `Lmain_14`, `Lmain_15`, `Lmain_16`, `17_24_1`, `17_24_2`, `17_24_3`, `17_24_4`, `17_24_5`, `17_24_6`, `17_24_7`, `17_24_8`, `17_20_1`, `17_20_2`, `17_20_3`, `17_20_4`, `21_24_1`, `21_24_2`, `21_24_3`, `21_24_4`, `17`, `18`, `19`, `20`, `21`, `22`, `23`, `24`, `17_18_1`, `17_18_2`, `19_20_1`, `19_20_2`, `21_22_1`, `21_22_2`, `23_24_1`, `23_24_2`) VALUES
+(2, '2026-10-11', 'sredniozaawansowana', 34, 13, 12, 7, 8, 16, 17, 18, 35, 2, 49, 9, 11, 10, 3, 32, 20, 25, 50, 19, 51, 52, 27, 56, 32, 56, 9, 11, 12, 49, 2, 3, 32, 11, 49, 3, 32, 3, 20, 35, 18, 34, 13, 17, 27, 25, 20, 2, 34, 12, 17, 9, 27, 56, 20, 34, 9, 56, 34, 11, 9, 49, 34, 49, 49, 3, 20, 56, 11, 9, 32, 3, 49, 34, 9, 11, 20, 56, 2, 27, 17, 12, 25, 35, 13, 18, 32, 3, 2, 12, 17, 27, 35, 18, 13, 25, 35, 25, 18, 13, 2, 27, 12, 17, 32, 56, 9, 11, 10, 49, 2, 3, 7, 20, 35, 8, 18, 51, 19, 34, 13, 50, 52, 17, 16, 27, 25, 10, 7, 8, 51, 19, 50, 52, 16, 10, 7, 19, 50, 16, 8, 51, 52, 10, 7, 16, 19, 50, 10, 51, 52, 8, 7, 16, 19, 50, 51, 10, 8, 52),
+(3, '2026-10-25', 'sredniozaawansowana', 2, 36, 3, 25, 7, 15, 19, 17, 18, 59, 9, 11, 10, 32, 60, 20, 16, 13, 12, 56, NULL, NULL, NULL, NULL, 20, 17, 7, 25, 32, 9, 19, 36, 20, 25, 32, 36, 20, 32, 56, 11, 61, 2, 12, 59, 15, 13, 11, 19, 61, 9, 59, 7, 15, 17, 11, 9, 7, 17, 11, 25, 7, 36, 11, 36, 36, 20, 9, 17, 25, 7, 32, 36, 20, 11, 7, 25, 9, 17, 61, 59, 15, 19, 56, 12, 2, 13, 32, 36, 19, 61, 59, 15, 56, 2, 12, 13, 56, 12, 2, 13, 61, 59, 19, 15, 20, 18, 11, 56, 32, 9, 59, 60, 56, 16, NULL, 11, 18, 61, 10, 2, 60, 12, NULL, 59, 15, NULL, 13, 3, 16, NULL, 18, 10, 60, NULL, NULL, 3, 16, 18, 60, 3, NULL, 10, NULL, NULL, 18, 60, 16, 3, 10, NULL, NULL, NULL, 18, 60, 16, 3, 10, NULL, NULL, NULL);
 
 -- --------------------------------------------------------
 
@@ -1002,7 +1020,13 @@ CREATE TABLE `turniej_tabele` (
 
 INSERT INTO `turniej_tabele` (`id`, `data`, `tabela`, `grupa`) VALUES
 (5, '2026-09-27', 'tabela_32x', 'podstawowa'),
-(6, '2026-09-27', 'tabela_16x', 'zaawansowana');
+(6, '2026-09-27', 'tabela_16x', 'zaawansowana'),
+(10, '2026-10-11', 'tabela_8x', 'podstawowa'),
+(11, '2026-10-11', 'tabela_24x', 'sredniozaawansowana'),
+(12, '2026-10-11', 'tabela_16x', 'zaawansowana'),
+(13, '2026-10-25', 'tabela_8x', 'podstawowa'),
+(14, '2026-10-25', 'tabela_24x', 'sredniozaawansowana'),
+(15, '2026-10-25', 'tabela_8x', 'zaawansowana');
 
 -- --------------------------------------------------------
 
@@ -1065,7 +1089,85 @@ INSERT INTO `turniej_zawodnik` (`id`, `turniej_data`, `zawodnik_id`) VALUES
 (42, '2026-09-27', 42),
 (43, '2026-09-27', 43),
 (44, '2026-09-27', 44),
-(45, '2026-09-27', 45);
+(45, '2026-09-27', 45),
+(84, '2026-10-11', 1),
+(62, '2026-10-11', 2),
+(67, '2026-10-11', 3),
+(46, '2026-10-11', 5),
+(51, '2026-10-11', 7),
+(52, '2026-10-11', 8),
+(64, '2026-10-11', 9),
+(66, '2026-10-11', 10),
+(65, '2026-10-11', 11),
+(49, '2026-10-11', 12),
+(48, '2026-10-11', 13),
+(56, '2026-10-11', 16),
+(58, '2026-10-11', 17),
+(59, '2026-10-11', 18),
+(74, '2026-10-11', 19),
+(69, '2026-10-11', 20),
+(72, '2026-10-11', 22),
+(77, '2026-10-11', 24),
+(70, '2026-10-11', 25),
+(79, '2026-10-11', 27),
+(57, '2026-10-11', 29),
+(68, '2026-10-11', 32),
+(47, '2026-10-11', 34),
+(61, '2026-10-11', 35),
+(83, '2026-10-11', 37),
+(71, '2026-10-11', 38),
+(78, '2026-10-11', 39),
+(80, '2026-10-11', 42),
+(60, '2026-10-11', 43),
+(81, '2026-10-11', 44),
+(50, '2026-10-11', 46),
+(53, '2026-10-11', 47),
+(55, '2026-10-11', 48),
+(63, '2026-10-11', 49),
+(73, '2026-10-11', 50),
+(75, '2026-10-11', 51),
+(76, '2026-10-11', 52),
+(82, '2026-10-11', 53),
+(85, '2026-10-11', 54),
+(86, '2026-10-11', 55),
+(87, '2026-10-11', 56),
+(88, '2026-10-11', 57),
+(120, '2026-10-25', 1),
+(90, '2026-10-25', 2),
+(93, '2026-10-25', 3),
+(95, '2026-10-25', 7),
+(102, '2026-10-25', 9),
+(104, '2026-10-25', 10),
+(103, '2026-10-25', 11),
+(118, '2026-10-25', 12),
+(117, '2026-10-25', 13),
+(116, '2026-10-25', 14),
+(96, '2026-10-25', 15),
+(115, '2026-10-25', 16),
+(98, '2026-10-25', 17),
+(99, '2026-10-25', 18),
+(97, '2026-10-25', 19),
+(110, '2026-10-25', 20),
+(91, '2026-10-25', 22),
+(94, '2026-10-25', 25),
+(112, '2026-10-25', 29),
+(106, '2026-10-25', 32),
+(105, '2026-10-25', 35),
+(92, '2026-10-25', 36),
+(111, '2026-10-25', 37),
+(107, '2026-10-25', 38),
+(108, '2026-10-25', 42),
+(113, '2026-10-25', 43),
+(123, '2026-10-25', 44),
+(119, '2026-10-25', 46),
+(114, '2026-10-25', 48),
+(121, '2026-10-25', 55),
+(122, '2026-10-25', 56),
+(89, '2026-10-25', 57),
+(100, '2026-10-25', 58),
+(101, '2026-10-25', 59),
+(109, '2026-10-25', 60),
+(124, '2026-10-25', 61);
 
 -- --------------------------------------------------------
 
@@ -1226,7 +1328,224 @@ INSERT INTO `wyniki` (`id`, `data`, `tabela`, `box_id`, `player1_id`, `player2_i
 (136, '2026-09-27', 'tabela_32x', 'L1_2_c_1', 11, 9, 10, 11, 'zakonczony', 'podstawowa', 3),
 (137, '2026-09-27', 'tabela_16x', 'L1_2_c_1', 33, 44, 6, 11, 'zakonczony', 'zaawansowana', 5),
 (138, '2026-09-27', 'tabela_32x', '1_2_1', 39, 9, 11, 6, 'zakonczony', 'podstawowa', 6),
-(139, '2026-09-27', 'tabela_16x', '1_2_1', 43, 44, 11, 3, 'zakonczony', 'zaawansowana', 5);
+(139, '2026-09-27', 'tabela_16x', '1_2_1', 43, 44, 11, 3, 'zakonczony', 'zaawansowana', 5),
+(142, '2026-10-11', 'tabela_8x', 'main_1', 5, NULL, 11, 0, 'zakonczony', 'podstawowa', 7),
+(143, '2026-10-11', 'tabela_8x', 'main_2', 22, 29, 5, 11, 'zakonczony', 'podstawowa', 1),
+(144, '2026-10-11', 'tabela_8x', 'main_3', 48, 24, 11, 5, 'zakonczony', 'podstawowa', 2),
+(145, '2026-10-11', 'tabela_24x', 'main_1', 20, 32, 10, 11, 'zakonczony', 'średniozaawansowana', 3),
+(146, '2026-10-11', 'tabela_24x', 'main_2', 35, 56, 8, 11, 'zakonczony', 'średniozaawansowana', 4),
+(147, '2026-10-11', 'tabela_16x', 'main_1', 47, NULL, 11, 0, 'zakonczony', 'zaawansowana', 7),
+(148, '2026-10-11', 'tabela_16x', 'main_3', 42, NULL, 11, 0, 'zakonczony', 'zaawansowana', 7),
+(149, '2026-10-11', 'tabela_16x', 'main_2', 1, 37, 11, 5, 'zakonczony', 'zaawansowana', 5),
+(150, '2026-10-11', 'tabela_16x', 'main_4', NULL, 39, 0, 11, 'zakonczony', 'zaawansowana', 7),
+(151, '2026-10-11', 'tabela_16x', 'main_5', 38, NULL, 11, 0, 'zakonczony', 'zaawansowana', 7),
+(152, '2026-10-11', 'tabela_16x', 'main_6', 55, 44, 2, 11, 'zakonczony', 'zaawansowana', 6),
+(153, '2026-10-11', 'tabela_16x', 'main_8', NULL, 43, 0, 11, 'zakonczony', 'zaawansowana', 7),
+(154, '2026-10-11', 'tabela_16x', 'main_7', 53, 54, 11, 5, 'zakonczony', 'zaawansowana', 5),
+(155, '2026-10-11', 'tabela_8x', 'main_4', 57, 46, 7, 11, 'zakonczony', 'podstawowa', 1),
+(156, '2026-10-11', 'tabela_24x', 'main_3', 51, 9, 5, 11, 'zakonczony', 'średniozaawansowana', 2),
+(157, '2026-10-11', 'tabela_24x', 'main_4', 11, 19, 11, 6, 'zakonczony', 'średniozaawansowana', 4),
+(158, '2026-10-11', 'tabela_24x', 'main_5', 50, 10, 8, 11, 'zakonczony', 'średniozaawansowana', 3),
+(159, '2026-10-11', 'tabela_24x', 'main_6', 49, 52, 11, 2, 'zakonczony', 'średniozaawansowana', 5),
+(160, '2026-10-11', 'tabela_24x', 'main_7', 27, 2, 10, 11, 'zakonczony', 'średniozaawansowana', 6),
+(161, '2026-10-11', 'tabela_24x', 'main_8', 3, 25, 11, 3, 'zakonczony', 'średniozaawansowana', 3),
+(162, '2026-10-11', 'tabela_8x', 'P1_4_1', 5, 29, 3, 11, 'zakonczony', 'podstawowa', 1),
+(163, '2026-10-11', 'tabela_24x', 'Pmain_1', 34, 32, 6, 11, 'zakonczony', 'średniozaawansowana', 2),
+(164, '2026-10-11', 'tabela_16x', 'P1_8_2', 42, 39, 11, 5, 'zakonczony', 'zaawansowana', 4),
+(165, '2026-10-11', 'tabela_16x', 'P1_8_3', 38, 44, 11, 7, 'zakonczony', 'zaawansowana', 5),
+(166, '2026-10-11', 'tabela_8x', 'P1_4_2', 48, 46, 11, 6, 'zakonczony', 'podstawowa', 1),
+(167, '2026-10-11', 'tabela_24x', 'Pmain_2', 56, 18, 11, 10, 'zakonczony', 'średniozaawansowana', 3),
+(168, '2026-10-11', 'tabela_16x', 'P1_8_4', 53, 43, 5, 11, 'zakonczony', 'zaawansowana', 6),
+(169, '2026-10-11', 'tabela_24x', 'Pmain_3', 8, 9, 2, 11, 'zakonczony', 'średniozaawansowana', 4),
+(170, '2026-10-11', 'tabela_24x', 'Pmain_4', 11, 7, 11, 6, 'zakonczony', 'średniozaawansowana', 2),
+(171, '2026-10-11', 'tabela_24x', 'Pmain_5', 12, 10, 11, 10, 'zakonczony', 'średniozaawansowana', 5),
+(172, '2026-10-11', 'tabela_24x', 'Pmain_6', 49, 16, 11, 5, 'zakonczony', 'średniozaawansowana', 4),
+(173, '2026-10-11', 'tabela_24x', 'Pmain_7', 17, 2, 4, 11, 'zakonczony', 'średniozaawansowana', 6),
+(174, '2026-10-11', 'tabela_16x', 'P1_8_1', 47, 1, 7, 11, 'zakonczony', 'zaawansowana', 3),
+(175, '2026-10-11', 'tabela_24x', 'Pmain_8', 3, 13, 11, 2, 'zakonczony', 'średniozaawansowana', 2),
+(176, '2026-10-11', 'tabela_24x', 'Lmain_1', 7, 20, 10, 11, 'zakonczony', 'średniozaawansowana', 1),
+(177, '2026-10-11', 'tabela_24x', 'Lmain_2', 35, 8, 11, 1, 'zakonczony', 'średniozaawansowana', 4),
+(178, '2026-10-11', 'tabela_24x', 'Lmain_3', 18, 51, 11, 2, 'zakonczony', 'średniozaawansowana', 6),
+(179, '2026-10-11', 'tabela_24x', 'Lmain_4', 19, 34, 7, 11, 'zakonczony', 'średniozaawansowana', 2),
+(180, '2026-10-11', 'tabela_24x', 'Lmain_5', 13, 50, 11, 8, 'zakonczony', 'średniozaawansowana', 5),
+(181, '2026-10-11', 'tabela_8x', 'L1_4_2', 24, 57, 8, 11, 'zakonczony', 'podstawowa', 3),
+(182, '2026-10-11', 'tabela_24x', 'P1_8_1', 32, 56, 11, 5, 'zakonczony', 'średniozaawansowana', 1),
+(183, '2026-10-11', 'tabela_24x', 'P1_8_2', 9, 11, 10, 11, 'zakonczony', 'średniozaawansowana', 4),
+(184, '2026-10-11', 'tabela_24x', 'Lmain_6', 52, 17, 3, 11, 'zakonczony', 'średniozaawansowana', 6),
+(185, '2026-10-11', 'tabela_8x', 'L1_4_1', NULL, 22, 0, 11, 'zakonczony', 'podstawowa', 7),
+(186, '2026-10-11', 'tabela_24x', 'P1_8_3', 12, 49, 4, 11, 'zakonczony', 'średniozaawansowana', 5),
+(187, '2026-10-11', 'tabela_24x', 'P1_8_4', 2, 3, 4, 11, 'zakonczony', 'średniozaawansowana', 2),
+(188, '2026-10-11', 'tabela_16x', 'L1_8_3', NULL, 55, 0, 11, 'zakonczony', 'zaawansowana', 7),
+(189, '2026-10-11', 'tabela_16x', 'L1_8_4', 54, NULL, 11, 0, 'zakonczony', 'zaawansowana', 7),
+(190, '2026-10-11', 'tabela_16x', 'L1_8_1', NULL, 37, 0, 11, 'zakonczony', 'zaawansowana', 7),
+(191, '2026-10-11', 'tabela_16x', 'L1_8_c_2', NULL, 44, 0, 11, 'zakonczony', 'zaawansowana', 7),
+(192, '2026-10-11', 'tabela_8x', 'P1_2_1', 29, 48, 4, 11, 'zakonczony', 'podstawowa', 1),
+(193, '2026-10-11', 'tabela_24x', 'Lmain_7', 16, 27, 9, 11, 'zakonczony', 'średniozaawansowana', 6),
+(194, '2026-10-11', 'tabela_8x', '7_8_1', NULL, 24, 0, 11, 'zakonczony', 'podstawowa', 7),
+(195, '2026-10-11', 'tabela_24x', 'Lmain_8', 25, 10, 11, 4, 'zakonczony', 'średniozaawansowana', 3),
+(196, '2026-10-11', 'tabela_16x', 'L1_8_c_3', 55, 39, 11, 8, 'zakonczony', 'zaawansowana', 2),
+(197, '2026-10-11', 'tabela_16x', 'L1_8_c_1', 37, 53, 6, 11, 'zakonczony', 'zaawansowana', 5),
+(198, '2026-10-11', 'tabela_24x', '17_24_1', 7, 8, 11, 0, 'zakonczony', 'średniozaawansowana', 4),
+(199, '2026-10-11', 'tabela_8x', 'L1_4_c_2', 57, 5, 8, 11, 'zakonczony', 'podstawowa', 1),
+(200, '2026-10-11', 'tabela_24x', '17_24_2', 51, 19, 9, 11, 'zakonczony', 'średniozaawansowana', 3),
+(201, '2026-10-11', 'tabela_24x', '17_24_3', 50, 52, 11, 4, 'zakonczony', 'średniozaawansowana', 2),
+(202, '2026-10-11', 'tabela_24x', 'L1_8_1', 20, 35, 11, 9, 'zakonczony', 'średniozaawansowana', 4),
+(203, '2026-10-11', 'tabela_24x', 'L1_8_2', 18, 34, 5, 11, 'zakonczony', 'średniozaawansowana', 5),
+(204, '2026-10-11', 'tabela_24x', 'L1_8_3', 13, 17, 5, 11, 'zakonczony', 'średniozaawansowana', 6),
+(205, '2026-10-11', 'tabela_8x', 'L1_4_c_1', 22, 46, 11, 9, 'zakonczony', 'podstawowa', 1),
+(206, '2026-10-11', 'tabela_16x', 'L1_8_c_4', 54, 47, 1, 11, 'zakonczony', 'zaawansowana', 3),
+(207, '2026-10-11', 'tabela_24x', 'L1_8_4', 27, 25, 11, 10, 'zakonczony', 'średniozaawansowana', 2),
+(208, '2026-10-11', 'tabela_24x', '17_24_4', 16, 10, 11, 3, 'zakonczony', 'średniozaawansowana', 4),
+(209, '2026-10-11', 'tabela_24x', '21_24_1', 8, 51, 2, 11, 'zakonczony', 'średniozaawansowana', 5),
+(210, '2026-10-11', 'tabela_24x', '17_20_1', 7, 19, 11, 4, 'zakonczony', 'średniozaawansowana', 6),
+(211, '2026-10-11', 'tabela_24x', 'L1_8_c_1', 20, 2, 11, 10, 'zakonczony', 'średniozaawansowana', 3),
+(212, '2026-10-11', 'tabela_24x', 'L1_8_c_2', 34, 12, 11, 5, 'zakonczony', 'średniozaawansowana', 1),
+(213, '2026-10-11', 'tabela_24x', 'L1_8_c_3', 17, 9, 7, 11, 'zakonczony', 'średniozaawansowana', 2),
+(214, '2026-10-11', 'tabela_24x', 'P1_4_1', 32, 11, 11, 4, 'zakonczony', 'średniozaawansowana', 5),
+(215, '2026-10-11', 'tabela_24x', 'P1_4_2', 49, 3, 8, 11, 'zakonczony', 'średniozaawansowana', 6),
+(216, '2026-10-11', 'tabela_8x', 'L1_2_1', 22, 5, 11, 3, 'zakonczony', 'podstawowa', 4),
+(217, '2026-10-11', 'tabela_24x', '21_24_2', 52, 10, 6, 11, 'zakonczony', 'średniozaawansowana', 2),
+(218, '2026-10-11', 'tabela_24x', '17_20_2', 50, 16, 8, 11, 'zakonczony', 'średniozaawansowana', 3),
+(219, '2026-10-11', 'tabela_24x', 'L1_8_c_4', 27, 56, 9, 11, 'zakonczony', 'średniozaawansowana', 1),
+(220, '2026-10-11', 'tabela_8x', '5_6_1', 46, 57, 11, 10, 'zakonczony', 'podstawowa', 5),
+(221, '2026-10-11', 'tabela_16x', 'P1_4_2', 38, 43, 4, 11, 'zakonczony', 'zaawansowana', 4),
+(222, '2026-10-11', 'tabela_16x', 'P1_4_1', 1, 42, 11, 9, 'zakonczony', 'zaawansowana', 6),
+(223, '2026-10-11', 'tabela_16x', '9_12_2', 39, 54, 11, 0, 'zakonczony', 'zaawansowana', 1),
+(224, '2026-10-11', 'tabela_16x', '11_12', NULL, 54, 0, 11, 'zakonczony', 'zaawansowana', 7),
+(225, '2026-10-11', 'tabela_16x', 'L1_4_2', 55, 47, 2, 11, 'zakonczony', 'zaawansowana', 1),
+(226, '2026-10-11', 'tabela_24x', 'L1_4_1', 20, 34, 7, 11, 'zakonczony', 'średniozaawansowana', 2),
+(227, '2026-10-11', 'tabela_24x', '23_24', 8, 52, 4, 11, 'zakonczony', 'średniozaawansowana', 3),
+(228, '2026-10-11', 'tabela_24x', '21_22', 51, 10, 8, 11, 'zakonczony', 'średniozaawansowana', 4),
+(229, '2026-10-11', 'tabela_16x', '9_12_1', 37, NULL, 11, 0, 'zakonczony', 'zaawansowana', 7),
+(230, '2026-10-11', 'tabela_24x', '19_20', 19, 50, 11, 8, 'zakonczony', 'średniozaawansowana', 5),
+(231, '2026-10-11', 'tabela_24x', '17_18', 7, 16, 11, 4, 'zakonczony', 'średniozaawansowana', 6),
+(232, '2026-10-11', 'tabela_24x', '13_16_1', 35, 18, 11, 10, 'zakonczony', 'średniozaawansowana', 1),
+(233, '2026-10-11', 'tabela_24x', '13_16_2', 13, 25, 5, 11, 'zakonczony', 'średniozaawansowana', 2),
+(234, '2026-10-11', 'tabela_24x', 'L1_4_2', 9, 56, 11, 6, 'zakonczony', 'średniozaawansowana', 3),
+(235, '2026-10-11', 'tabela_8x', 'L1_2_c_1', 22, 29, 11, 6, 'zakonczony', 'podstawowa', 4),
+(236, '2026-10-11', 'tabela_16x', 'L1_4_1', 53, 44, 4, 11, 'zakonczony', 'zaawansowana', 6),
+(237, '2026-10-11', 'tabela_16x', '9_10', 37, 39, 5, 11, 'zakonczony', 'zaawansowana', 5),
+(238, '2026-10-11', 'tabela_24x', '9_12_1', 2, 12, 11, 6, 'zakonczony', 'średniozaawansowana', 2),
+(239, '2026-10-11', 'tabela_24x', '9_12_2', 17, 27, 4, 11, 'zakonczony', 'średniozaawansowana', 3),
+(240, '2026-10-11', 'tabela_24x', 'L1_4_c_1', 34, 11, 11, 6, 'zakonczony', 'średniozaawansowana', 1),
+(241, '2026-10-11', 'tabela_8x', '1_2_1', 48, 22, 8, 11, 'zakonczony', 'podstawowa', 4),
+(242, '2026-10-11', 'tabela_24x', 'L1_4_c_2', 9, 49, 7, 11, 'zakonczony', 'średniozaawansowana', 2),
+(243, '2026-10-11', 'tabela_24x', '13_14', 35, 25, 9, 11, 'zakonczony', 'średniozaawansowana', 5),
+(244, '2026-10-11', 'tabela_24x', '15_16', 18, 13, 10, 11, 'zakonczony', 'średniozaawansowana', 6),
+(245, '2026-10-11', 'tabela_24x', '7_8_1', 20, 56, 11, 9, 'zakonczony', 'średniozaawansowana', 3),
+(246, '2026-10-11', 'tabela_24x', '11_12', 12, 17, 10, 11, 'zakonczony', 'średniozaawansowana', 1),
+(247, '2026-10-11', 'tabela_16x', 'L1_4_c_1', 44, 42, 11, 4, 'zakonczony', 'zaawansowana', 2),
+(248, '2026-10-11', 'tabela_16x', 'L1_4_c_2', 47, 38, 11, 5, 'zakonczony', 'zaawansowana', 3),
+(249, '2026-10-11', 'tabela_24x', '9_10', 2, 27, 11, 6, 'zakonczony', 'średniozaawansowana', 4),
+(250, '2026-10-11', 'tabela_16x', '7_8_1', 53, 55, 11, 10, 'zakonczony', 'zaawansowana', 6),
+(251, '2026-10-11', 'tabela_24x', '5_6_1', 11, 9, 4, 11, 'zakonczony', 'średniozaawansowana', 1),
+(252, '2026-10-11', 'tabela_16x', 'P1_2_1', 1, 43, 3, 11, 'zakonczony', 'zaawansowana', 5),
+(253, '2026-10-11', 'tabela_24x', 'L1_2_1', 34, 49, 9, 11, 'zakonczony', 'średniozaawansowana', 2),
+(254, '2026-10-11', 'tabela_16x', 'L1_2_1', 44, 47, 11, 6, 'zakonczony', 'zaawansowana', 5),
+(255, '2026-10-11', 'tabela_16x', '5_6_1', 42, 38, 11, 9, 'zakonczony', 'zaawansowana', 6),
+(256, '2026-10-11', 'tabela_24x', 'P1_2_1', 32, 3, 11, 10, 'zakonczony', 'średniozaawansowana', 3),
+(257, '2026-10-11', 'tabela_16x', 'L1_2_c_1', 44, 1, 11, 8, 'zakonczony', 'zaawansowana', 5),
+(258, '2026-10-11', 'tabela_24x', 'L1_2_c_1', 49, 3, 5, 11, 'zakonczony', 'średniozaawansowana', 2),
+(259, '2026-10-11', 'tabela_16x', '1_2_1', 43, 44, 11, 8, 'zakonczony', 'zaawansowana', 3),
+(260, '2026-10-11', 'tabela_24x', '1_2_1', 32, 3, 11, 3, 'zakonczony', 'średniozaawansowana', 2),
+(261, '2026-10-25', 'tabela_8x', 'main_1', 57, NULL, 11, 0, 'zakonczony', 'podstawowa', 7),
+(262, '2026-10-25', 'tabela_8x', 'main_2', 48, 29, 10, 11, 'zakonczony', 'podstawowa', 1),
+(263, '2026-10-25', 'tabela_8x', 'main_3', 58, 14, 11, 4, 'zakonczony', 'podstawowa', 4),
+(264, '2026-10-25', 'tabela_24x', 'main_1', 16, 20, 3, 11, 'zakonczony', 'średniozaawansowana', 2),
+(265, '2026-10-25', 'tabela_24x', 'main_4', 10, 56, 5, 11, 'zakonczony', 'średniozaawansowana', 3),
+(266, '2026-10-25', 'tabela_24x', 'main_5', 12, 32, 4, 11, 'zakonczony', 'średniozaawansowana', 5),
+(267, '2026-10-25', 'tabela_24x', 'main_8', 60, 13, 11, 10, 'zakonczony', 'średniozaawansowana', 6),
+(268, '2026-10-25', 'tabela_8x', 'main_4', 46, 22, 2, 11, 'zakonczony', 'podstawowa', 4),
+(269, '2026-10-25', 'tabela_24x', 'main_2', 18, NULL, 11, 0, 'zakonczony', 'średniozaawansowana', 7),
+(270, '2026-10-25', 'tabela_24x', 'main_3', NULL, 11, 0, 11, 'zakonczony', 'średniozaawansowana', 7),
+(271, '2026-10-25', 'tabela_24x', 'main_6', 9, NULL, 11, 0, 'zakonczony', 'średniozaawansowana', 7),
+(272, '2026-10-25', 'tabela_24x', 'main_7', NULL, 59, 0, 11, 'zakonczony', 'średniozaawansowana', 7),
+(273, '2026-10-25', 'tabela_8x', 'main_1', 35, 44, 2, 11, 'zakonczony', 'zaawansowana', 2),
+(274, '2026-10-25', 'tabela_8x', 'main_2', 43, 37, 11, 4, 'zakonczony', 'zaawansowana', 5),
+(275, '2026-10-25', 'tabela_24x', 'Pmain_1', 2, 20, 5, 11, 'zakonczony', 'średniozaawansowana', 3),
+(276, '2026-10-25', 'tabela_24x', 'Pmain_2', 18, 17, 9, 11, 'zakonczony', 'średniozaawansowana', 1),
+(277, '2026-10-25', 'tabela_24x', 'Pmain_3', 7, 11, 11, 8, 'zakonczony', 'średniozaawansowana', 4),
+(278, '2026-10-25', 'tabela_8x', 'main_4', 55, 38, 9, 11, 'zakonczony', 'zaawansowana', 6),
+(279, '2026-10-25', 'tabela_24x', 'Pmain_4', 56, 25, 7, 11, 'zakonczony', 'średniozaawansowana', 2),
+(280, '2026-10-25', 'tabela_24x', 'Pmain_6', 9, 15, 11, 5, 'zakonczony', 'średniozaawansowana', 5),
+(281, '2026-10-25', 'tabela_24x', 'Pmain_7', 19, 59, 11, 8, 'zakonczony', 'średniozaawansowana', 3),
+(282, '2026-10-25', 'tabela_8x', 'P1_4_1', 57, 29, 3, 11, 'zakonczony', 'podstawowa', 1),
+(283, '2026-10-25', 'tabela_8x', 'P1_4_2', 58, 22, 9, 11, 'zakonczony', 'podstawowa', 4),
+(284, '2026-10-25', 'tabela_24x', 'Pmain_8', 60, 36, 3, 11, 'zakonczony', 'średniozaawansowana', 2),
+(285, '2026-10-25', 'tabela_8x', 'L1_4_1', NULL, 48, 0, 11, 'zakonczony', 'podstawowa', 7),
+(286, '2026-10-25', 'tabela_8x', 'L1_4_2', 14, 46, 11, 7, 'zakonczony', 'podstawowa', 1),
+(287, '2026-10-25', 'tabela_8x', 'main_3', 42, 1, 7, 11, 'zakonczony', 'zaawansowana', 6),
+(288, '2026-10-25', 'tabela_8x', 'L1_4_c_1', 48, 58, 6, 11, 'zakonczony', 'podstawowa', 4),
+(289, '2026-10-25', 'tabela_24x', 'P1_8_1', 20, 17, 11, 7, 'zakonczony', 'średniozaawansowana', 2),
+(290, '2026-10-25', 'tabela_24x', 'P1_8_2', 7, 25, 8, 11, 'zakonczony', 'średniozaawansowana', 5),
+(291, '2026-10-25', 'tabela_24x', 'Pmain_5', 3, 32, 0, 11, 'zakonczony', 'średniozaawansowana', 6),
+(292, '2026-10-25', 'tabela_24x', 'P1_8_3', 32, 9, 11, 1, 'zakonczony', 'średniozaawansowana', 3),
+(293, '2026-10-25', 'tabela_24x', 'P1_8_4', 19, 36, 6, 11, 'zakonczony', 'średniozaawansowana', 6),
+(294, '2026-10-25', 'tabela_8x', 'P1_2_1', 29, 22, 6, 11, 'zakonczony', 'podstawowa', 1),
+(295, '2026-10-25', 'tabela_24x', 'Lmain_1', 56, 16, 11, 5, 'zakonczony', 'średniozaawansowana', 5),
+(296, '2026-10-25', 'tabela_24x', 'Lmain_2', NULL, 11, 0, 11, 'zakonczony', 'średniozaawansowana', 7),
+(297, '2026-10-25', 'tabela_24x', 'Lmain_3', 18, 61, 5, 11, 'zakonczony', 'średniozaawansowana', 2),
+(298, '2026-10-25', 'tabela_24x', 'Lmain_4', 10, 2, 6, 11, 'zakonczony', 'średniozaawansowana', 3),
+(299, '2026-10-25', 'tabela_8x', 'L1_4_c_2', 14, 57, 11, 9, 'zakonczony', 'podstawowa', 4),
+(300, '2026-10-25', 'tabela_24x', 'Lmain_5', 60, 12, 9, 11, 'zakonczony', 'średniozaawansowana', 1),
+(301, '2026-10-25', 'tabela_24x', 'Lmain_6', NULL, 59, 0, 11, 'zakonczony', 'średniozaawansowana', 7),
+(302, '2026-10-25', 'tabela_24x', 'Lmain_7', 15, NULL, 11, 0, 'zakonczony', 'średniozaawansowana', 7),
+(303, '2026-10-25', 'tabela_8x', 'P1_4_1', 44, 43, 2, 11, 'zakonczony', 'zaawansowana', 6),
+(304, '2026-10-25', 'tabela_24x', 'P1_4_1', 20, 25, 11, 8, 'zakonczony', 'średniozaawansowana', 5),
+(305, '2026-10-25', 'tabela_24x', 'P1_4_2', 32, 36, 11, 3, 'zakonczony', 'średniozaawansowana', 2),
+(306, '2026-10-25', 'tabela_8x', 'L1_4_1', 35, 37, 3, 11, 'zakonczony', 'zaawansowana', 3),
+(307, '2026-10-25', 'tabela_24x', 'L1_8_1', 56, 11, 9, 11, 'zakonczony', 'średniozaawansowana', 1),
+(308, '2026-10-25', 'tabela_24x', 'L1_8_2', 61, 2, 11, 5, 'zakonczony', 'średniozaawansowana', 4),
+(309, '2026-10-25', 'tabela_8x', 'L1_4_2', 42, 55, 11, 3, 'zakonczony', 'zaawansowana', 6),
+(310, '2026-10-25', 'tabela_24x', 'L1_8_3', 12, 59, 10, 11, 'zakonczony', 'średniozaawansowana', 5),
+(311, '2026-10-25', 'tabela_8x', 'L1_2_1', 58, 14, 11, 5, 'zakonczony', 'podstawowa', 4),
+(312, '2026-10-25', 'tabela_8x', '5_6_1', 48, 57, 11, 4, 'zakonczony', 'podstawowa', 1),
+(313, '2026-10-25', 'tabela_8x', '7_8_1', NULL, 46, 0, 11, 'zakonczony', 'podstawowa', 7),
+(314, '2026-10-25', 'tabela_24x', 'Lmain_8', 13, 3, 11, 0, 'zakonczony', 'średniozaawansowana', 6),
+(315, '2026-10-25', 'tabela_24x', 'L1_8_4', 15, 13, 11, 9, 'zakonczony', 'średniozaawansowana', 2),
+(316, '2026-10-25', 'tabela_24x', '17_24_1', 16, NULL, 11, 0, 'zakonczony', 'średniozaawansowana', 7),
+(317, '2026-10-25', 'tabela_24x', '17_24_3', 60, NULL, 11, 0, 'zakonczony', 'średniozaawansowana', 7),
+(318, '2026-10-25', 'tabela_24x', '17_24_4', NULL, 3, 0, 11, 'zakonczony', 'średniozaawansowana', 7),
+(319, '2026-10-25', 'tabela_24x', '17_24_2', 18, 10, 11, 7, 'zakonczony', 'średniozaawansowana', 3),
+(320, '2026-10-25', 'tabela_24x', 'L1_8_c_1', 11, 19, 11, 6, 'zakonczony', 'średniozaawansowana', 5),
+(321, '2026-10-25', 'tabela_24x', 'L1_8_c_2', 61, 9, 2, 11, 'zakonczony', 'średniozaawansowana', 1),
+(322, '2026-10-25', 'tabela_24x', 'L1_8_c_3', 59, 7, 7, 11, 'zakonczony', 'średniozaawansowana', 6),
+(323, '2026-10-25', 'tabela_8x', 'P1_4_2', 1, 38, 9, 11, 'zakonczony', 'zaawansowana', 3),
+(324, '2026-10-25', 'tabela_24x', '17_20_1', 16, 18, 7, 11, 'zakonczony', 'średniozaawansowana', 4),
+(325, '2026-10-25', 'tabela_24x', '13_16_1', 56, 2, 11, 10, 'zakonczony', 'średniozaawansowana', 2),
+(326, '2026-10-25', 'tabela_24x', '13_16_2', 12, 13, 11, 7, 'zakonczony', 'średniozaawansowana', 1),
+(327, '2026-10-25', 'tabela_24x', 'L1_8_c_4', 15, 17, 3, 11, 'zakonczony', 'średniozaawansowana', 6),
+(328, '2026-10-25', 'tabela_8x', '7_8_1', 35, 55, 5, 11, 'zakonczony', 'zaawansowana', 5),
+(329, '2026-10-25', 'tabela_24x', '21_24_1', NULL, 10, 0, 11, 'zakonczony', 'średniozaawansowana', 7),
+(330, '2026-10-25', 'tabela_24x', '21_22', 10, NULL, 11, 0, 'zakonczony', 'średniozaawansowana', 7),
+(331, '2026-10-25', 'tabela_8x', 'L1_2_c_1', 58, 29, 11, 5, 'zakonczony', 'podstawowa', 1),
+(332, '2026-10-25', 'tabela_24x', 'L1_4_1', 11, 9, 11, 6, 'zakonczony', 'średniozaawansowana', 4),
+(333, '2026-10-25', 'tabela_24x', 'L1_4_2', 7, 17, 11, 10, 'zakonczony', 'średniozaawansowana', 2),
+(334, '2026-10-25', 'tabela_24x', '9_12_1', 19, 61, 2, 11, 'zakonczony', 'średniozaawansowana', 5),
+(335, '2026-10-25', 'tabela_24x', '9_12_2', 59, 15, 11, 7, 'zakonczony', 'średniozaawansowana', 3),
+(336, '2026-10-25', 'tabela_8x', 'L1_4_c_2', 42, 44, 6, 11, 'zakonczony', 'zaawansowana', 6),
+(337, '2026-10-25', 'tabela_8x', '1_2_1', 22, 58, 5, 11, 'zakonczony', 'podstawowa', 1),
+(338, '2026-10-25', 'tabela_24x', '13_14', 56, 12, 11, 8, 'zakonczony', 'średniozaawansowana', 2),
+(339, '2026-10-25', 'tabela_24x', '15_16', 2, 13, 11, 10, 'zakonczony', 'średniozaawansowana', 5),
+(340, '2026-10-25', 'tabela_24x', 'P1_2_1', 20, 32, 3, 11, 'zakonczony', 'średniozaawansowana', 6),
+(341, '2026-10-25', 'tabela_8x', 'L1_4_c_1', 37, 1, 5, 11, 'zakonczony', 'zaawansowana', 3),
+(342, '2026-10-25', 'tabela_24x', '9_10', 61, 59, 11, 6, 'zakonczony', 'średniozaawansowana', 4),
+(343, '2026-10-25', 'tabela_24x', '17_20_2', 60, 3, 11, 0, 'zakonczony', 'średniozaawansowana', 5),
+(344, '2026-10-25', 'tabela_24x', '17_18', 18, 60, 11, 3, 'zakonczony', 'średniozaawansowana', 1),
+(345, '2026-10-25', 'tabela_24x', '11_12', 19, 15, 7, 11, 'zakonczony', 'średniozaawansowana', 2),
+(346, '2026-10-25', 'tabela_24x', '7_8_1', 9, 17, 11, 4, 'zakonczony', 'średniozaawansowana', 5),
+(347, '2026-10-25', 'tabela_24x', 'L1_4_c_1', 11, 25, 11, 10, 'zakonczony', 'średniozaawansowana', 3),
+(348, '2026-10-25', 'tabela_24x', 'L1_4_c_2', 7, 36, 10, 11, 'zakonczony', 'średniozaawansowana', 6),
+(349, '2026-10-25', 'tabela_8x', 'P1_2_1', 43, 38, 11, 6, 'zakonczony', 'zaawansowana', 4),
+(350, '2026-10-25', 'tabela_8x', 'L1_2_1', 1, 44, 7, 11, 'zakonczony', 'zaawansowana', 2),
+(351, '2026-10-25', 'tabela_8x', '5_6_1', 37, 42, 5, 11, 'zakonczony', 'zaawansowana', 5),
+(352, '2026-10-25', 'tabela_24x', 'L1_2_1', 11, 36, 6, 11, 'zakonczony', 'średniozaawansowana', 1),
+(353, '2026-10-25', 'tabela_24x', '5_6_1', 25, 7, 9, 11, 'zakonczony', 'średniozaawansowana', 2),
+(354, '2026-10-25', 'tabela_8x', 'L1_2_c_1', 44, 38, 8, 11, 'zakonczony', 'zaawansowana', 3),
+(355, '2026-10-25', 'tabela_24x', '19_20', 16, 3, 11, 0, 'zakonczony', 'średniozaawansowana', 5),
+(356, '2026-10-25', 'tabela_24x', 'L1_2_c_1', 36, 20, 11, 8, 'zakonczony', 'średniozaawansowana', 1),
+(357, '2026-10-25', 'tabela_8x', '1_2_1', 43, 38, 11, 3, 'zakonczony', 'zaawansowana', 2),
+(358, '2026-10-25', 'tabela_24x', '1_2_1', 32, 36, 11, 6, 'zakonczony', 'średniozaawansowana', 1);
 
 -- --------------------------------------------------------
 
@@ -1239,6 +1558,7 @@ CREATE TABLE `zawodnik` (
   `fname` varchar(50) NOT NULL,
   `lname` varchar(50) NOT NULL,
   `grupa` enum('podstawowa','średniozaawansowana','zaawansowana','') NOT NULL,
+  `previous_grupa` enum('podstawowa','średniozaawansowana','zaawansowana') DEFAULT NULL,
   `group_change_date` date DEFAULT NULL,
   `zmiana_2_turniej` enum('podstawowa','średniozaawansowana','zaawansowana') DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
@@ -1247,53 +1567,68 @@ CREATE TABLE `zawodnik` (
 -- Dumping data for table `zawodnik`
 --
 
-INSERT INTO `zawodnik` (`id`, `fname`, `lname`, `grupa`, `group_change_date`, `zmiana_2_turniej`) VALUES
-(1, 'Krystian', 'Zarych', 'zaawansowana', NULL, NULL),
-(2, 'Szczepan', 'Wójcik', 'podstawowa', NULL, NULL),
-(3, 'Antoni', 'Rajner', 'podstawowa', NULL, NULL),
-(4, 'Andżelika', 'Lubas', 'podstawowa', NULL, NULL),
-(5, 'Kornelia', 'Lubas', 'podstawowa', NULL, NULL),
-(6, 'Olivia', 'Lubas', 'podstawowa', NULL, NULL),
-(7, 'Lena', 'Kędzia', 'podstawowa', NULL, NULL),
-(8, 'Lena', 'Babiarz', 'podstawowa', NULL, NULL),
-(9, 'Franek', 'Plęs', 'podstawowa', NULL, NULL),
-(10, 'Kacper', 'Sołtys', 'podstawowa', NULL, NULL),
-(11, 'Przemysław', 'Kordecki', 'podstawowa', NULL, NULL),
-(12, 'Antosia', 'Tomoń', 'podstawowa', NULL, NULL),
-(13, 'Lena', 'Koczot', 'podstawowa', NULL, NULL),
-(14, 'Malwina', 'Koczot', 'podstawowa', NULL, NULL),
-(15, 'Milena', 'Kowalska', 'podstawowa', NULL, NULL),
-(16, 'Wiktoria', 'Babiarz', 'podstawowa', NULL, NULL),
-(17, 'Nataniel', 'Stachura', 'podstawowa', NULL, NULL),
-(18, 'Filip', 'Tomoń', 'podstawowa', NULL, NULL),
-(19, 'Maciej', 'Pasternak', 'podstawowa', NULL, NULL),
-(20, 'Tomasz', 'Kozak', 'podstawowa', NULL, NULL),
-(21, 'Arkadiusz', 'Bator', 'podstawowa', NULL, NULL),
-(22, 'Dawid', 'Babiarz', 'podstawowa', NULL, NULL),
-(23, 'Maja', 'Bator', 'podstawowa', NULL, NULL),
-(24, 'Filip', 'Kozak', 'podstawowa', NULL, NULL),
-(25, 'Wiktor', 'Herbut', 'podstawowa', NULL, NULL),
-(26, 'Magdalena', 'Babiarz', 'podstawowa', NULL, NULL),
-(27, 'Barbara', 'Kozak', 'podstawowa', NULL, NULL),
-(28, 'Natalia', 'Herbut', 'podstawowa', NULL, NULL),
-(29, 'Zuzanna', 'Tomoń', 'podstawowa', NULL, NULL),
-(30, 'Wiktoria', 'Stanisławczyk', 'podstawowa', NULL, NULL),
-(31, 'Paweł', 'Banaś', 'zaawansowana', NULL, NULL),
-(32, 'Michał', 'Wójcik', 'zaawansowana', NULL, NULL),
-(33, 'Robert', 'Rajner', 'zaawansowana', NULL, NULL),
-(34, 'Sławomir', 'Lubas', 'zaawansowana', NULL, NULL),
-(35, 'Mateusz', 'Szoka', 'zaawansowana', NULL, NULL),
-(36, 'Zuzanna', 'Szoka', 'zaawansowana', NULL, NULL),
-(37, 'Wojciech', 'Herbut', 'zaawansowana', NULL, NULL),
-(38, 'Fabian', 'Herbut', 'zaawansowana', NULL, NULL),
-(39, 'Piotr', 'Kozak', 'zaawansowana', NULL, NULL),
-(40, 'Franciszek', 'Stawarz', 'zaawansowana', NULL, NULL),
-(41, 'Sławomir', 'Bator', 'zaawansowana', NULL, NULL),
-(42, 'Jacek', 'Wójcik', 'zaawansowana', NULL, NULL),
-(43, 'Piotr', 'Tomoń', 'zaawansowana', NULL, NULL),
-(44, 'Paweł', 'Babiarz', 'zaawansowana', NULL, NULL),
-(45, 'Martyna', 'Ząbek', 'podstawowa', NULL, NULL);
-
+INSERT INTO `zawodnik` (`id`, `fname`, `lname`, `grupa`, `previous_grupa`, `group_change_date`, `zmiana_2_turniej`) VALUES
+(1, 'Krystian', 'Zarych', 'zaawansowana', NULL, NULL, NULL),
+(2, 'Szczepan', 'Wójcik', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(3, 'Antoni', 'Rajner', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(4, 'Andżelika', 'Lubas', 'podstawowa', NULL, NULL, NULL),
+(5, 'Kornelia', 'Lubas', 'podstawowa', NULL, NULL, NULL),
+(6, 'Olivia', 'Lubas', 'podstawowa', NULL, NULL, NULL),
+(7, 'Lena', 'Kędzia', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(8, 'Lena', 'Babiarz', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(9, 'Franciszek', 'Plęs', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(10, 'Kacper', 'Sołtys', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(11, 'Przemysław', 'Kordecki', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(12, 'Antosia', 'Tomoń', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(13, 'Lena', 'Koczot', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(14, 'Malwina', 'Koczot', 'podstawowa', NULL, NULL, NULL),
+(15, 'Milena', 'Kowalska', 'średniozaawansowana', 'podstawowa', '2026-10-25', NULL),
+(16, 'Wiktoria', 'Babiarz', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(17, 'Nataniel', 'Stachura', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(18, 'Filip', 'Tomoń', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(19, 'Maciej', 'Pasternak', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(20, 'Tomasz', 'Kozak', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(21, 'Arkadiusz', 'Bator', 'podstawowa', NULL, NULL, NULL),
+(22, 'Dawid', 'Babiarz', 'podstawowa', NULL, NULL, NULL),
+(23, 'Maja', 'Bator', 'podstawowa', NULL, NULL, NULL),
+(24, 'Filip', 'Kozak', 'podstawowa', NULL, NULL, NULL),
+(25, 'Wiktor', 'Herbut', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(26, 'Magdalena', 'Babiarz', 'podstawowa', NULL, NULL, NULL),
+(27, 'Barbara', 'Kozak', 'średniozaawansowana', NULL, NULL, 'podstawowa'),
+(28, 'Natalia', 'Herbut', 'podstawowa', NULL, NULL, NULL),
+(29, 'Zuzanna', 'Tomoń', 'podstawowa', NULL, NULL, NULL),
+(30, 'Wiktoria', 'Stanisławczyk', 'podstawowa', NULL, NULL, NULL),
+(31, 'Paweł', 'Banaś', 'zaawansowana', NULL, NULL, NULL),
+(32, 'Michał', 'Wójcik', 'średniozaawansowana', NULL, NULL, 'zaawansowana'),
+(33, 'Robert', 'Rajner', 'zaawansowana', NULL, NULL, NULL),
+(34, 'Sławomir', 'Lubas', 'średniozaawansowana', NULL, NULL, 'zaawansowana'),
+(35, 'Mateusz', 'Szoka', 'zaawansowana', 'średniozaawansowana', '2026-10-25', 'zaawansowana'),
+(36, 'Zuzanna', 'Szoka', 'średniozaawansowana', 'zaawansowana', '2026-10-25', NULL),
+(37, 'Wojciech', 'Herbut', 'zaawansowana', NULL, NULL, NULL),
+(38, 'Fabian', 'Herbut', 'zaawansowana', NULL, NULL, NULL),
+(39, 'Piotr', 'Kozak', 'zaawansowana', NULL, NULL, 'podstawowa'),
+(40, 'Franciszek', 'Stawarz', 'zaawansowana', NULL, NULL, NULL),
+(41, 'Sławomir', 'Bator', 'zaawansowana', NULL, NULL, NULL),
+(42, 'Jacek', 'Wójcik', 'zaawansowana', NULL, NULL, NULL),
+(43, 'Piotr', 'Tomoń', 'zaawansowana', NULL, NULL, NULL),
+(44, 'Paweł', 'Babiarz', 'zaawansowana', NULL, NULL, NULL),
+(45, 'Martyna', 'Ząbek', 'podstawowa', NULL, NULL, NULL),
+(46, 'Szymon', 'Tomoń', 'podstawowa', NULL, NULL, NULL),
+(47, 'Aleksander', 'Lubaś', 'zaawansowana', NULL, NULL, NULL),
+(48, 'Hania', 'Babiarz', 'podstawowa', NULL, NULL, NULL),
+(49, 'Piotr', 'Kurdziel', 'średniozaawansowana', NULL, NULL, NULL),
+(50, 'Ksawery', 'Cynar', 'średniozaawansowana', NULL, NULL, NULL),
+(51, 'Nel', 'Bar', 'średniozaawansowana', NULL, NULL, NULL),
+(52, 'Weronika', 'Bogaczyk', 'średniozaawansowana', NULL, NULL, NULL),
+(53, 'Igor', 'Sobczak', 'zaawansowana', NULL, NULL, NULL),
+(54, 'Tadeusz', 'Babiarz', 'zaawansowana', NULL, NULL, NULL),
+(55, 'Patryk', 'Zegar', 'zaawansowana', NULL, NULL, NULL),
+(56, 'Paweł', 'Brzuszek', 'średniozaawansowana', NULL, NULL, NULL),
+(57, 'Klara', 'Rajner', 'podstawowa', NULL, NULL, NULL),
+(58, 'Franciszek', 'Gadamski', 'podstawowa', NULL, NULL, NULL),
+(59, 'Wioletta', 'Cynar', 'średniozaawansowana', NULL, NULL, NULL),
+(60, 'Natalia', 'Łyczak', 'średniozaawansowana', NULL, NULL, NULL),
+(61, 'Konrad', 'Podsiadło', 'średniozaawansowana', NULL, NULL, NULL);
 
 --
 -- Indeksy dla zrzutów tabel
@@ -1365,19 +1700,19 @@ ALTER TABLE `zawodnik`
 -- AUTO_INCREMENT for table `tabela_8x`
 --
 ALTER TABLE `tabela_8x`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
 
 --
 -- AUTO_INCREMENT for table `tabela_16x`
 --
 ALTER TABLE `tabela_16x`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
 
 --
 -- AUTO_INCREMENT for table `tabela_24x`
 --
 ALTER TABLE `tabela_24x`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
 -- AUTO_INCREMENT for table `tabela_32x`
@@ -1395,25 +1730,25 @@ ALTER TABLE `tabela_48x`
 -- AUTO_INCREMENT for table `turniej_tabele`
 --
 ALTER TABLE `turniej_tabele`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
 
 --
 -- AUTO_INCREMENT for table `turniej_zawodnik`
 --
 ALTER TABLE `turniej_zawodnik`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=46;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=125;
 
 --
 -- AUTO_INCREMENT for table `wyniki`
 --
 ALTER TABLE `wyniki`
-  MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=140;
+  MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=359;
 
 --
 -- AUTO_INCREMENT for table `zawodnik`
 --
 ALTER TABLE `zawodnik`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=46;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=62;
 
 --
 -- Constraints for dumped tables
